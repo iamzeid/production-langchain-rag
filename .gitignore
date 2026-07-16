@@ -1,0 +1,11 @@
+# Virtual environments managed by uv
+.venv/
+
+# Python artifacts
+__pycache__/
+*.py[oc]
+build/
+dist/
+
+# Local environment variables
+.env
